@@ -1,0 +1,144 @@
+/* ===== Основные стили ===== */
+body {
+  margin: 0;
+  font-family: 'Merriweather', serif;
+  background-color: #f8f9f9;
+}
+
+/* ===== Шапка ===== */
+.header {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.display-4 {
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+.lead {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+/* ===== Контейнер ===== */
+.layout {
+  display: flex;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===== Кошик ===== */
+.cart-box {
+  width: 250px;  
+  flex-shrink: 0;      
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+.cart-item img {
+  width: 140px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.cart-box h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.cart-empty {
+  font-style: italic;
+  color: #999;
+}
+
+/* ===== Товары ===== */
+.products {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* ровно 3 карточки в ряд */
+  gap: 20px;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+/* Единственный эффект */
+.product-card:hover {
+  transform: scale(1.02);
+}
+
+.product-card img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== Кнопки ===== */
+button {
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px 40px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ===== Лічильник ===== */
+.details-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.counter-wrapper {
+  display: flex;
+  align-items: center;
+  background: #f2ede7;
+  border-radius: 6px;
+}
+
+.items__control {
+  width: 35px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.items__current {
+  width: 35px;
+  text-align: center;
+}
+
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ===== Форма ===== */
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.order-form button {
+  background: #28a745;
+  padding: 10px;
+  border-radius: 4px;
+  color: #fff;
+}
